@@ -1,0 +1,6 @@
+{
+  "name": "陕西筑久恒业项目管理有限公司",
+  "description": "陕西筑久恒业项目管理有限公司官方门户网站。提供工程量概预算测算、全过程造价审计控制、招标代理服务，集成智能造价AI顾问提供24小时定额咨询与造价政策答疑。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
